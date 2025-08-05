@@ -11,10 +11,9 @@ void TitleScene::Initialize() {
 	audio_ = Audio::GetInstance();
 }
 
-void TitleScene::Update() {}
+void TitleScene::Update() { cursor.Update(); }
 
 void TitleScene::Draw() {
-	// 描画処理//
 	// 背景
 	Sprite::PreDraw();
 
@@ -29,4 +28,6 @@ void TitleScene::Draw() {
 	Sprite::PreDraw();
 
 	Sprite::PostDraw();
+
+	cursor.IMGUI_POS();
 }

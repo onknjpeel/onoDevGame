@@ -1,5 +1,6 @@
 #pragma once
 #include "KamataEngine.h"
+#include "Cursor.h"
 
 using namespace KamataEngine;
 
@@ -25,4 +26,6 @@ private:
 	Audio* audio_ = nullptr;
 
 	bool isFinished_ = false;
+
+	Cursor cursor;
 };
