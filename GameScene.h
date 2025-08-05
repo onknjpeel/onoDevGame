@@ -17,5 +17,7 @@ public:
 	void Draw();
 
 private:
-
+	DirectXCommon* dxc_ = nullptr;
+	Input* input_ = nullptr;
+	Audio* audio_ = nullptr;
 };
