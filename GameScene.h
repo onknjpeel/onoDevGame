@@ -16,8 +16,13 @@ public:
 	// 描画
 	void Draw();
 
+	// シーン終了フラグ
+	bool IsFinished() { return isFinished_; }
+
 private:
 	DirectXCommon* dxc_ = nullptr;
 	Input* input_ = nullptr;
 	Audio* audio_ = nullptr;
+
+	bool isFinished_ = false;
 };
